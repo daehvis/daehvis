@@ -7,8 +7,27 @@
   <a href="https://t.me/tu-usuario">Telegram</a>
 </p>
 
-## 👨‍💻 About me
-Hola, soy **Tu Nombre** — Desarrollador Frontend enfocado en crear aplicaciones web modernas y escalables.
+<h2 align="center">Know About Me</h2>
+
+<table border="0">
+  <tr>
+    <td width="30%" align="center" valign="middle">
+      <!-- Reemplaza la URL con el enlace de tu GIF o imagen -->
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjEx.../giphy.gif" width="100%" alt="Brain GIF" />
+    </td>
+    <td width="70%" valign="middle">
+      <h3>Hey there! I'm TuNombre 👋</h3>
+      <p>
+        I'm a Frontend Developer passionate about building clean, responsive, and modern web applications with React.
+      </p>
+      <p>
+        When I'm not coding, you can find me practicing Taekwondo 🥋, working on digital art 🎨, or tweaking my Linux setup 🐧.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<hr>
 
 ## 🛠️ Technologies
 <!-- Badges de tecnologías usando Shields.io -->
